@@ -1,0 +1,6 @@
+node_modules
+.next
+docs
+.env*
+.vercel
+*.log
